@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mi Web</title>
+</head>
+<body>
+
+    <h1>Hola Mundo</h1>
+
+    <form action="procesar.php" method="post">
+        <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre">
+        </div>
+
+        <div class="form-group">
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" name="edad">
+        </div>
+
+        <button type="submit">Enviar al Servidor</button>
+    </form>
+
+    <hr> <div class="product-card">
+        <div class="image-card" style="background-image: url('https://media.revistagq.com/photos/658bf39c9162ca42af289422/4:3/w_2220,h_1665,c_limit/8.RicoVerhoeven%E2%80%99sMercedesG-ClassWidetrack.jpg')">
+        </div>
+        
+        <div class="product-info">
+            <h2>Mercedes Benz C300</h2> <div class="colors">
+                <span class="red-btn">Rojo</span>
+                <span class="gray-btn">Gris</span>
+            </div>
+            <button id="cartButton">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

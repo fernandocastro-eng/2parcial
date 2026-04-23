@@ -1,0 +1,71 @@
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    padding: 20px; 
+}
+
+form {
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    margin-bottom: 30px; 
+    max-width: 400px; 
+}
+
+
+label, input {
+    display: block; 
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: white;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+    margin-top: 10px;
+}
+
+
+.image-card {
+    width: 100%;
+    max-width: 500px;
+    height: 350px; /* Mantén la altura para que se vea la imagen */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    /* Esto hace que el cambio de color de carro no sea brusco */
+    transition: background-image 0.5s ease; 
+}
+
+
+.product-card {
+    margin-top: 20px;
+}
+
+.colors span {
+    margin-right: 15px;
+    font-weight: bold;
+    cursor: pointer; 
+}
+
+image-card.red {
+    background-image: url('https://noticias.coches.com/wp-content/uploads/2021/02/Mercedes-Benz-Clase-C-2021-21.jpg');
+}
+
+.image-card.gray {
+    background-image: url('https://noticias.coches.com/wp-content/uploads/2021/02/Mercedes-Benz-Clase-C-2021-17.jpg');
+}
